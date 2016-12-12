@@ -1,6 +1,8 @@
 Welcome to the xas-dra-2 wiki!
 
-This is the work to update in my free time my 3-year BSc thesis (made between mid 2007 and end of 2008) to modern GNU/Linux standards.
+For now, you just can find the old and deprecated code of XAS-DRA 1.0, wait until the re-design according new GNU/Linux architecture, and update to 2.0 (it is planed to be done in my free time, at the end of December, 2016).
+
+The version 1.0 was the work done for my Technical Computer Engineering BSc thesis (made between mid 2007 and end of 2008).
 
 What was this project about? Well, to summarise it, it was an alternative login system for Debian-like GNU/Linux systems, such as Ubuntu. XAS-DRA stands for "eXtensible Autentication System with Dynamic Restriction's Access".
 
